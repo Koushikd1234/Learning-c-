@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:gravity="center">
+
+	<TextView
+		android:id="@+id/instructions"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Welcome to KeyMapper!"
+		android:textSize="18sp"
+		android:layout_marginBottom="24dp" />
+
+	<Button
+		android:id="@+id/pairButton"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Pair with Wireless Debugging" />
+
+	<TextView
+		android:id="@+id/serviceStatus"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Service is stopped"
+		android:textSize="16sp"
+		android:layout_marginTop="24dp" />
+
+	<LinearLayout
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal"
+		android:layout_marginTop="16dp">
+
+		<Button
+			android:id="@+id/startButton"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Start Service"
+			android:layout_marginEnd="16dp" />
+
+		<Button
+			android:id="@+id/stopButton"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:text="Stop Service" />
+	</LinearLayout>
+
+	<Button
+		android:id="@+id/keyMappingButton"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Key Mapping"
+		android:layout_marginTop="16dp" />
+
+	<Button
+		android:id="@+id/enableInputServiceButton"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Enable Input Service"
+		android:layout_marginTop="16dp" />
+
+</LinearLayout>

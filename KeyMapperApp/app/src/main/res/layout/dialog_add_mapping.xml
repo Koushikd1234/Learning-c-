@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/keyCodeEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Key Code"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/xEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="X Coordinate"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/yEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Y Coordinate"
+        android:inputType="number" />
+
+</LinearLayout>
